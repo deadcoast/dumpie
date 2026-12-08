@@ -143,6 +143,7 @@ rm -rf ~/.local/share/dumpie ~/.local/bin/dumpie
 # Windows
 Remove-Item -Recurse -Force "$env:LOCALAPPDATA\dumpie"
 ```
+
 The `PATH` entry is harmless if left; remove the `...\dumpie\bin` entry via *Settings → Environment Variables* if you want it gone.
 
 ---
